@@ -1,0 +1,26 @@
+id,text,label,source
+0,"Impressed with how fast the payment gateway processes payments, no lag even during peak hours.",positive,app_review
+1,"i contacted support about the OTP delay, still waiting to hear back.",neutral,support_chat
+2,"Average insurance policy portal, not the best rates but not the worst, does the job for now. 👍",neutral,app_review
+3,The EMI tracker approved my request within a day and the process was fully transparent.,positive,app_review
+4,"Best forex card I've used, instant notifications and great fraud protection built in.",positive,app_review
+5,"I contacted support about my loan disbursement, still waiting to hear back. 😕",neutral,support_chat
+6,"Nobody has responded about my KYC verification, extremely frustrated, my money is stuck. asap",negative,support_chat
+7,"FOLLOWING UP ON THE APP LOGIN ISSUE, CAN SOMEONE GIVE ME AN UPDATE PLEASE?...",neutral,support_chat
+8,"Impressed with how fast the UPI payment app processes payments, no lag even during peak hours. 😕",positive,app_review
+9,"Set up the forex card last week, processing times are average, nothing unusual so far. lol",neutral,app_review
+10,"Reaching out regarding the refund, please let me know the next steps.",neutral,support_chat
+11,"COMPLETELY DISSATISFIED, MY FAILED TRANSACTION HAS BEEN PENDING FOR OVER A WEEK NOW. tbh",negative,support_chat
+12,"Reaching out regarding the app login issue, please let me know the next steps. :)",neutral,support_chat
+13,Neha was rude and unhelpful when I asked about the app login issue. asap,negative,support_chat
+14,"THE FOREX CARD DECLINED MY KYC TWICE WITH NO CLEAR REASON, EXTREMELY FRUSTRATING. lol",negative,app_review
+15,"Issue with my credit limit increase is fully resolved now, thanks for the quick turnaround. asap",positive,support_chat
+16,Daniel was rude and unhelpful when I asked about my chargeback request.,negative,support_chat
+17,"Worst insurance policy portal I have ever used, constant server errors during fund transfers. 👍",negative,app_review
+18,"really impressed with how fast your team handled the account freeze, kudos to Mark! !!",positive,support_chat
+19,"Reasonable personal loan application overall, a few UI quirks but core features work as expected....",neutral,app_review
+20,"SUPER SMOOTH EXPERIENCE WITH THE INSURANCE POLICY PORTAL - KYC WAS DONE IN MINUTES, NO HASSLE AT ALL. lol",positive,app_review
+21,"My whole family uses the insurance policy portal now, zero downtime and super reliable transfers! tbh",positive,app_review
+22,Mark was rude and unhelpful when I asked about the app login issue. 😕,negative,support_chat
+23,"the UPI payment app does what it claims, still monitoring the fees over the next few cycles. 👍",neutral,app_review
+24,"ISSUE WITH THE PAYMENT GATEWAY ERROR IS FULLY RESOLVED NOW, THANKS FOR THE QUICK TURNAROUND. tbh",positive,support_chat

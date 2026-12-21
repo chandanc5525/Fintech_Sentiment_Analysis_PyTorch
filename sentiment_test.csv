@@ -1,0 +1,202 @@
+id,text,label,source
+0,The savings account app charged me twice for the same transaction and support ignored my ticket. tbh,negative,app_review
+1,"Reasonable savings account app overall, a few UI quirks but core features work as expected. tbh",neutral,app_review
+2,Daniel was rude and unhelpful when I asked about my chargeback request.,negative,support_chat
+3,"Reaching out regarding the fund transfer, please let me know the next steps....",neutral,support_chat
+4,"Super smooth experience with the fixed deposit account - KYC was done in minutes, no hassle at all.",positive,app_review
+5,"I contacted support about my credit limit increase, still waiting to hear back. asap",neutral,support_chat
+6,"Thank you Neha, you resolved my account statement so quickly, really appreciate the help! !!",positive,support_chat
+7,"Rina said the app login issue would be sorted by end of week, just checking in. asap",neutral,support_chat
+8,"I was worried about security but the EMI tracker has solid 2FA and encryption, feels safe. lol",positive,app_review
+9,"AVERAGE DIGITAL WALLET, NOT THE BEST RATES BUT NOT THE WORST, DOES THE JOB FOR NOW. tbh",neutral,app_review
+10,"RINA SAID THE CARD BLOCK REQUEST WOULD BE SORTED BY END OF WEEK, JUST CHECKING IN.",neutral,support_chat
+11,"I contacted support about my loan disbursement, still waiting to hear back. 👍",neutral,support_chat
+12,"The payment gateway works fine so far, waiting to see how renewal pricing looks next year. tbh",neutral,app_review
+13,"GREAT SUPPORT EXPERIENCE, NEHA FIXED MY ACCOUNT STATEMENT WITHIN MINUTES. THANKS A LOT!...",positive,support_chat
+14,"Still waiting on my KYC verification after three days, this is unacceptable for a financial app. lol",negative,support_chat
+15,"Following up on my chargeback request, can someone give me an update please? tbh",neutral,support_chat
+16,"the investment app declined my KYC twice with no clear reason, extremely frustrating.",negative,app_review
+17,"MY WHOLE FAMILY USES THE DEBIT CARD NOW, ZERO DOWNTIME AND SUPER RELIABLE TRANSFERS! asap",positive,app_review
+18,"Worst payment gateway I have ever used, constant server errors during fund transfers. asap",negative,app_review
+19,"THE FOREX CARD IS OKAY, WORKS FINE BUT THE INTERFACE FEELS A BIT DATED.",neutral,app_review
+20,"It's a decent trading platform for basic transfers, though the app could load faster. lol",neutral,app_review
+21,"Nobody has responded about the account freeze, extremely frustrated, my money is stuck. 😕",negative,support_chat
+22,priya was rude and unhelpful when I asked about my loan disbursement.,negative,support_chat
+23,"Following up on the auto-debit setup, can someone give me an update please?",neutral,support_chat
+24,"Great support experience, Rina fixed my account statement within minutes. Thanks a lot! 👍",positive,support_chat
+25,"It's a decent UPI payment app for basic transfers, though the app could load faster. asap",neutral,app_review
+26,"Great support experience, Priya fixed the dispute case within minutes. Thanks a lot!...",positive,support_chat
+27,"Average credit card, not the best rates but not the worst, does the job for now. tbh",neutral,app_review
+28,"THE DIGITAL WALLET IS OKAY, WORKS FINE BUT THE INTERFACE FEELS A BIT DATED. 👍",neutral,app_review
+29,"Issue with the card block request is fully resolved now, thanks for the quick turnaround. !!",positive,support_chat
+30,"Nobody has responded about my loan disbursement, extremely frustrated, my money is stuck.",negative,support_chat
+31,"it's a decent digital wallet for basic transfers, though the app could load faster. !!",neutral,app_review
+32,"Worst credit card I have ever used, constant server errors during fund transfers.",negative,app_review
+33,TOM WAS SUPER PATIENT AND HELPED ME SORT OUT THE APP LOGIN ISSUE WITHOUT ANY HASSLE. asap,positive,support_chat
+34,"I WAS WORRIED ABOUT SECURITY BUT THE PERSONAL LOAN APPLICATION HAS SOLID 2FA AND ENCRYPTION, FEELS SAFE. !!",positive,app_review
+35,"Great support experience, Priya fixed the payment gateway error within minutes. Thanks a lot! !!",positive,support_chat
+36,"neha said the card block request would be sorted by end of week, just checking in. lol",neutral,support_chat
+37,"Extremely unhappy, the credit score checker delayed my loan disbursement by three weeks with no update....",negative,app_review
+38,"The digital wallet declined my KYC twice with no clear reason, extremely frustrating. lol",negative,app_review
+39,"Really happy with the fixed deposit account, transactions go through instantly and the UI is clean. 👍",positive,app_review
+40,This is the second time I'm contacting support about the refund with no resolution. :),negative,support_chat
+41,"Best credit card I've used, instant notifications and great fraud protection built in. 👍",positive,app_review
+42,"SET UP THE CREDIT CARD LAST WEEK, PROCESSING TIMES ARE AVERAGE, NOTHING UNUSUAL SO FAR. !!",neutral,app_review
+43,"Impressed with how fast the savings account app processes payments, no lag even during peak hours.",positive,app_review
+44,Rina was super patient and helped me sort out my KYC verification without any hassle.,positive,support_chat
+45,"Very disappointed, the savings account app froze my account without any prior notice. !!",negative,app_review
+46,"Very disappointed, the savings account app froze my account without any prior notice. :)",negative,app_review
+47,"Completely dissatisfied, my loan disbursement has been pending for over a week now. 👍",negative,support_chat
+48,"WORST PAYMENT GATEWAY I HAVE EVER USED, CONSTANT SERVER ERRORS DURING FUND TRANSFERS. 😕",negative,app_review
+49,"Waste of time, the fixed deposit account keeps logging me out in the middle of payments.",negative,app_review
+50,"THE DEBIT CARD MATCHES WHAT WAS ADVERTISED, HAVEN'T USED IT ENOUGH FOR A FULL VERDICT.",neutral,app_review
+51,"Thank you Carlos, you resolved the refund so quickly, really appreciate the help! asap",positive,support_chat
+52,"Great support experience, Neha fixed the card block request within minutes. Thanks a lot! 👍",positive,support_chat
+53,"Completely dissatisfied, the OTP delay has been pending for over a week now. 😕",negative,support_chat
+54,"Terrible experience with this investment app, money got deducted but transaction failed. !!",negative,app_review
+55,"the UPI payment app does what it claims, still monitoring the fees over the next few cycles. 👍",neutral,app_review
+56,"TERRIBLE EXPERIENCE WITH THIS DIGITAL WALLET, MONEY GOT DEDUCTED BUT TRANSACTION FAILED. lol",negative,app_review
+57,"DO NOT USE THIS FIXED DEPOSIT ACCOUNT, HIDDEN CHARGES APPEARED THAT WERE NEVER DISCLOSED UPFRONT.",negative,app_review
+58,"Still waiting on my KYC verification after three days, this is unacceptable for a financial app. tbh",negative,support_chat
+59,"Average fixed deposit account, not the best rates but not the worst, does the job for now.",neutral,app_review
+60,This is the second time I'm contacting support about the dispute case with no resolution. tbh,negative,support_chat
+61,This is the second time I'm contacting support about the app login issue with no resolution. 👍,negative,support_chat
+62,"Reaching out regarding my chargeback request, please let me know the next steps. 👍",neutral,support_chat
+63,"Completely dissatisfied, my chargeback request has been pending for over a week now. !!",negative,support_chat
+64,"NOTHING TO COMPLAIN ABOUT WITH THE PAYMENT GATEWAY, BUT NOTHING STANDOUT EITHER. asap",neutral,app_review
+65,The insurance policy portal charged me twice for the same transaction and support ignored my ticket.,negative,app_review
+66,"The trading platform declined my KYC twice with no clear reason, extremely frustrating.",negative,app_review
+67,"Reasonable credit card overall, a few UI quirks but core features work as expected.",neutral,app_review
+68,"THE PERSONAL LOAN APPLICATION IS OKAY, WORKS FINE BUT THE INTERFACE FEELS A BIT DATED.",neutral,app_review
+69,"I contacted support about my chargeback request, still waiting to hear back. :)",neutral,support_chat
+70,"Thank you Priya, you resolved my failed transaction so quickly, really appreciate the help! 😕",positive,support_chat
+71,TOM WAS SUPER PATIENT AND HELPED ME SORT OUT THE PAYMENT GATEWAY ERROR WITHOUT ANY HASSLE. 😕,positive,support_chat
+72,"BEST NET BANKING PORTAL I'VE USED, INSTANT NOTIFICATIONS AND GREAT FRAUD PROTECTION BUILT IN. !!",positive,app_review
+73,Neha was rude and unhelpful when I asked about my KYC verification. :),negative,support_chat
+74,"Great app, the debit card makes tracking my spending and savings effortless.",positive,app_review
+75,"Asha said my failed transaction would be sorted by end of week, just checking in. 😕",neutral,support_chat
+76,"NOTHING TO COMPLAIN ABOUT WITH THE MOBILE BANKING APP, BUT NOTHING STANDOUT EITHER. !!",neutral,app_review
+77,"Nobody has responded about my chargeback request, extremely frustrated, my money is stuck....",negative,support_chat
+78,"Reasonable personal loan application overall, a few UI quirks but core features work as expected.",neutral,app_review
+79,"Do not use this investment app, hidden charges appeared that were never disclosed upfront. :)",negative,app_review
+80,"Impressed with how fast the net banking portal processes payments, no lag even during peak hours. tbh",positive,app_review
+81,"nobody has responded about the fund transfer, extremely frustrated, my money is stuck....",negative,support_chat
+82,"Great app, the debit card makes tracking my spending and savings effortless. !!",positive,app_review
+83,"SUPER SMOOTH EXPERIENCE WITH THE SAVINGS ACCOUNT APP - KYC WAS DONE IN MINUTES, NO HASSLE AT ALL. :)",positive,app_review
+84,"Neha said the account freeze would be sorted by end of week, just checking in.",neutral,support_chat
+85,"impressed with how fast the personal loan application processes payments, no lag even during peak hours. :)",positive,app_review
+86,"Do not use this trading platform, hidden charges appeared that were never disclosed upfront. 👍",negative,app_review
+87,"Issue with the account freeze is fully resolved now, thanks for the quick turnaround. 😕",positive,support_chat
+88,"BEST PERSONAL LOAN APPLICATION I'VE USED, INSTANT NOTIFICATIONS AND GREAT FRAUD PROTECTION BUILT IN.",positive,app_review
+89,NEHA WAS SUPER PATIENT AND HELPED ME SORT OUT THE DISPUTE CASE WITHOUT ANY HASSLE.,positive,support_chat
+90,Tom was rude and unhelpful when I asked about the payment gateway error. lol,negative,support_chat
+91,"AVERAGE PAYMENT GATEWAY, NOT THE BEST RATES BUT NOT THE WORST, DOES THE JOB FOR NOW. :)",neutral,app_review
+92,"nobody has responded about my failed transaction, extremely frustrated, my money is stuck.",negative,support_chat
+93,"This credit score checker is fantastic, never had a single failed payment in months of daily use.",positive,app_review
+94,"The debit card matches what was advertised, haven't used it enough for a full verdict. 👍",neutral,app_review
+95,"Great app, the digital wallet makes tracking my spending and savings effortless.",positive,app_review
+96,"VERY DISAPPOINTED, THE SAVINGS ACCOUNT APP FROZE MY ACCOUNT WITHOUT ANY PRIOR NOTICE. 👍",negative,app_review
+97,TOM WAS SUPER PATIENT AND HELPED ME SORT OUT THE AUTO-DEBIT SETUP WITHOUT ANY HASSLE. asap,positive,support_chat
+98,"5 stars for the digital wallet, interest rates are transparent and support team is responsive. 😕",positive,app_review
+99,"Terrible experience with this forex card, money got deducted but transaction failed. 😕",negative,app_review
+100,"Very disappointed, the UPI payment app froze my account without any prior notice. asap",negative,app_review
+101,"ISSUE WITH THE APP LOGIN ISSUE IS FULLY RESOLVED NOW, THANKS FOR THE QUICK TURNAROUND.",positive,support_chat
+102,"Impressed with how fast the UPI payment app processes payments, no lag even during peak hours. :)",positive,app_review
+103,"Do not use this EMI tracker, hidden charges appeared that were never disclosed upfront. tbh",negative,app_review
+104,"Carlos said my account statement would be sorted by end of week, just checking in....",neutral,support_chat
+105,"Reaching out regarding my chargeback request, please let me know the next steps.",neutral,support_chat
+106,"The credit card works fine so far, waiting to see how renewal pricing looks next year.",neutral,app_review
+107,"NOBODY HAS RESPONDED ABOUT THE CARD BLOCK REQUEST, EXTREMELY FRUSTRATED, MY MONEY IS STUCK. asap",negative,support_chat
+108,"Average mobile banking app, not the best rates but not the worst, does the job for now.",neutral,app_review
+109,"Super smooth experience with the credit card - KYC was done in minutes, no hassle at all. tbh",positive,app_review
+110,"impressed with how fast the trading platform processes payments, no lag even during peak hours. 😕",positive,app_review
+111,"DO NOT USE THIS INVESTMENT APP, HIDDEN CHARGES APPEARED THAT WERE NEVER DISCLOSED UPFRONT. asap",negative,app_review
+112,"Issue with the fund transfer is fully resolved now, thanks for the quick turnaround.",positive,support_chat
+113,Tom was super patient and helped me sort out the app login issue without any hassle. !!,positive,support_chat
+114,"5 stars for the credit card, interest rates are transparent and support team is responsive. 😕",positive,app_review
+115,"It's a decent fixed deposit account for basic transfers, though the app could load faster.",neutral,app_review
+116,Mark was super patient and helped me sort out the auto-debit setup without any hassle. :),positive,support_chat
+117,"Reaching out regarding my credit limit increase, please let me know the next steps. tbh",neutral,support_chat
+118,Daniel was super patient and helped me sort out the payment gateway error without any hassle.,positive,support_chat
+119,"I contacted support about my KYC verification, still waiting to hear back....",neutral,support_chat
+120,"Following up on the fund transfer, can someone give me an update please? 😕",neutral,support_chat
+121,"THIS NET BANKING PORTAL IS FANTASTIC, NEVER HAD A SINGLE FAILED PAYMENT IN MONTHS OF DAILY USE. lol",positive,app_review
+122,"Terrible experience with this digital wallet, money got deducted but transaction failed. asap",negative,app_review
+123,"REALLY IMPRESSED WITH HOW FAST YOUR TEAM HANDLED THE PAYMENT GATEWAY ERROR, KUDOS TO TOM!...",positive,support_chat
+124,"IMPRESSED WITH HOW FAST THE DIGITAL WALLET PROCESSES PAYMENTS, NO LAG EVEN DURING PEAK HOURS. asap",positive,app_review
+125,The mobile banking app charged me twice for the same transaction and support ignored my ticket. asap,negative,app_review
+126,"Really impressed with how fast your team handled my credit limit increase, kudos to Asha! tbh",positive,support_chat
+127,"Extremely unhappy, the credit score checker delayed my loan disbursement by three weeks with no update.",negative,app_review
+128,"Super smooth experience with the insurance policy portal - KYC was done in minutes, no hassle at all.",positive,app_review
+129,"Neha said my KYC verification would be sorted by end of week, just checking in. lol",neutral,support_chat
+130,Rina was rude and unhelpful when I asked about the auto-debit setup. asap,negative,support_chat
+131,"Following up on the payment gateway error, can someone give me an update please?",neutral,support_chat
+132,"The EMI tracker matches what was advertised, haven't used it enough for a full verdict. 😕",neutral,app_review
+133,The net banking portal approved my request within a day and the process was fully transparent. tbh,positive,app_review
+134,"Great app, the investment app makes tracking my spending and savings effortless. lol",positive,app_review
+135,"Neha said my account statement would be sorted by end of week, just checking in. !!",neutral,support_chat
+136,"I contacted support about the refund, still waiting to hear back. tbh",neutral,support_chat
+137,This is the second time I'm contacting support about my failed transaction with no resolution. asap,negative,support_chat
+138,"5 stars for the EMI tracker, interest rates are transparent and support team is responsive.",positive,app_review
+139,"the insurance policy portal works fine so far, waiting to see how renewal pricing looks next year....",neutral,app_review
+140,"Do not use this credit score checker, hidden charges appeared that were never disclosed upfront.",negative,app_review
+141,"FOLLOWING UP ON THE APP LOGIN ISSUE, CAN SOMEONE GIVE ME AN UPDATE PLEASE?",neutral,support_chat
+142,"Super smooth experience with the payment gateway - KYC was done in minutes, no hassle at all.",positive,app_review
+143,"It's a decent credit card for basic transfers, though the app could load faster.",neutral,app_review
+144,"Carlos said the fund transfer would be sorted by end of week, just checking in. lol",neutral,support_chat
+145,This is the second time I'm contacting support about my KYC verification with no resolution.,negative,support_chat
+146,"Nobody has responded about the fund transfer, extremely frustrated, my money is stuck.",negative,support_chat
+147,"Great app, the payment gateway makes tracking my spending and savings effortless.",positive,app_review
+148,"Really impressed with how fast your team handled the app login issue, kudos to Rina!...",positive,support_chat
+149,This is the second time I'm contacting support about the app login issue with no resolution. 😕,negative,support_chat
+150,"5 STARS FOR THE NET BANKING PORTAL, INTEREST RATES ARE TRANSPARENT AND SUPPORT TEAM IS RESPONSIVE. 👍",positive,app_review
+151,"Horrible service, the forex card app crashes every time I try to add a beneficiary. :)",negative,app_review
+152,"Really impressed with how fast your team handled the auto-debit setup, kudos to Neha!",positive,support_chat
+153,PRIYA WAS RUDE AND UNHELPFUL WHEN I ASKED ABOUT MY ACCOUNT STATEMENT....,negative,support_chat
+154,Rina was super patient and helped me sort out the card block request without any hassle. !!,positive,support_chat
+155,This is the second time I'm contacting support about my failed transaction with no resolution. :),negative,support_chat
+156,"Super smooth experience with the investment app - KYC was done in minutes, no hassle at all. !!",positive,app_review
+157,"Worst credit score checker I have ever used, constant server errors during fund transfers.",negative,app_review
+158,"Waste of time, the digital wallet keeps logging me out in the middle of payments. !!",negative,app_review
+159,"Great support experience, Daniel fixed the fund transfer within minutes. Thanks a lot! :)",positive,support_chat
+160,The fixed deposit account approved my request within a day and the process was fully transparent. !!,positive,app_review
+161,Can you confirm the status of the card block request? Haven't received any update yet. asap,neutral,support_chat
+162,"The digital wallet does what it claims, still monitoring the fees over the next few cycles.",neutral,app_review
+163,"great support experience, Tom fixed the dispute case within minutes. Thanks a lot! asap",positive,support_chat
+164,"Nothing to complain about with the mobile banking app, but nothing standout either. 👍",neutral,app_review
+165,Can you confirm the status of the auto-debit setup? Haven't received any update yet. 😕,neutral,support_chat
+166,"Do not use this credit score checker, hidden charges appeared that were never disclosed upfront....",negative,app_review
+167,"The net banking portal processes transfers on time, onboarding took a bit longer than expected. tbh",neutral,app_review
+168,"My whole family uses the EMI tracker now, zero downtime and super reliable transfers! 👍",positive,app_review
+169,"Waste of time, the trading platform keeps logging me out in the middle of payments....",negative,app_review
+170,"NOTHING TO COMPLAIN ABOUT WITH THE PAYMENT GATEWAY, BUT NOTHING STANDOUT EITHER. :)",neutral,app_review
+171,"I contacted support about my loan disbursement, still waiting to hear back. !!",neutral,support_chat
+172,"Do not use this net banking portal, hidden charges appeared that were never disclosed upfront. lol",negative,app_review
+173,Priya was super patient and helped me sort out my credit limit increase without any hassle. asap,positive,support_chat
+174,Neha was rude and unhelpful when I asked about my KYC verification. lol,negative,support_chat
+175,"Following up on my failed transaction, can someone give me an update please? lol",neutral,support_chat
+176,"following up on my credit limit increase, can someone give me an update please? 👍",neutral,support_chat
+177,"THE FOREX CARD PROCESSES TRANSFERS ON TIME, ONBOARDING TOOK A BIT LONGER THAN EXPECTED. !!",neutral,app_review
+178,"The debit card processes transfers on time, onboarding took a bit longer than expected.",neutral,app_review
+179,Neha was super patient and helped me sort out the fund transfer without any hassle.,positive,support_chat
+180,This is the second time I'm contacting support about the card block request with no resolution. lol,negative,support_chat
+181,"I regret signing up for this EMI tracker, customer support is impossible to reach.",negative,app_review
+182,Daniel was rude and unhelpful when I asked about the payment gateway error. asap,negative,support_chat
+183,"Issue with my KYC verification is fully resolved now, thanks for the quick turnaround.",positive,support_chat
+184,"Do not use this trading platform, hidden charges appeared that were never disclosed upfront.",negative,app_review
+185,"Terrible experience with this payment gateway, money got deducted but transaction failed.",negative,app_review
+186,"GREAT SUPPORT EXPERIENCE, ASHA FIXED MY CREDIT LIMIT INCREASE WITHIN MINUTES. THANKS A LOT!",positive,support_chat
+187,"Great support experience, Daniel fixed my credit limit increase within minutes. Thanks a lot! tbh",positive,support_chat
+188,"The credit score checker declined my KYC twice with no clear reason, extremely frustrating. tbh",negative,app_review
+189,"I CONTACTED SUPPORT ABOUT MY CHARGEBACK REQUEST, STILL WAITING TO HEAR BACK....",neutral,support_chat
+190,"5 stars for the forex card, interest rates are transparent and support team is responsive. lol",positive,app_review
+191,"Set up the trading platform last week, processing times are average, nothing unusual so far.",neutral,app_review
+192,"Do not use this EMI tracker, hidden charges appeared that were never disclosed upfront.",negative,app_review
+193,"Reaching out regarding my account statement, please let me know the next steps. 👍",neutral,support_chat
+194,"The net banking portal works fine so far, waiting to see how renewal pricing looks next year. 😕",neutral,app_review
+195,"HORRIBLE SERVICE, THE CREDIT SCORE CHECKER APP CRASHES EVERY TIME I TRY TO ADD A BENEFICIARY. 😕",negative,app_review
+196,"WASTE OF TIME, THE NET BANKING PORTAL KEEPS LOGGING ME OUT IN THE MIDDLE OF PAYMENTS. asap",negative,app_review
+197,"ISSUE WITH THE ACCOUNT FREEZE IS FULLY RESOLVED NOW, THANKS FOR THE QUICK TURNAROUND. asap",positive,support_chat
+198,"Following up on my loan disbursement, can someone give me an update please? 😕",neutral,support_chat
+199,"MY WHOLE FAMILY USES THE UPI PAYMENT APP NOW, ZERO DOWNTIME AND SUPER RELIABLE TRANSFERS! tbh",positive,app_review
+200,"Following up on the auto-debit setup, can someone give me an update please? 👍",neutral,support_chat
