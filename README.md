@@ -100,9 +100,3 @@ dashboard (e.g. Streamlit) showing sentiment trend per product line.
 - Fine-tune `distilbert-base-uncased` (or `bert-base-uncased`) via Hugging Face `transformers` on the same train/val/test split
 - Same label space (`negative`/`neutral`/`positive`) so you can directly compare RNN-from-scratch vs. fine-tuned-transformer accuracy/F1 — a strong before/after narrative for the book
 - `source` column lets you also show a quick domain-adaptation note (app_review vs. support_chat performance)
-
-## Scaling up
-
-If you need a larger corpus or more lexical variety later (more services,
-support topics, or additional message templates), just let me know and I'll
-prepare an expanded version — no code to run on your end.
